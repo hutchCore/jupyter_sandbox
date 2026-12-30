@@ -9,6 +9,7 @@ dependencies = [
     "matplotlib",
     "notebook",
     "numpy",
-    "pandas"
+    "pandas",
     "sympy",
+    "ipywidgets",
 ]
